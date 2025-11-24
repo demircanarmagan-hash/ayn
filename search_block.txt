@@ -1,0 +1,4 @@
+                    <p id="error-message" class="text-red-500 text-xs italic mt-2 hidden">Bu alan boş bırakılamaz.</p>
+                </div>
+
+                <!-- === YENİ: HAFTANIN TEMASI ÖNERİ KUTUSU === -->

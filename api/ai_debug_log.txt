@@ -1,0 +1,18 @@
+[2025-11-24 13:22:11] Yeni itiraf eklendi. ID: 295. İçerik uzunluğu: 19
+[2025-11-24 13:22:11] Arka plan işlemleri başladı. ID: 295
+[2025-11-24 13:22:11] Hashtagler işlendi.
+[2025-11-24 13:22:11] Gemini API çağrılıyor...
+[2025-11-24 13:22:12] Gemini Yanıtı: API Hata: Your API key was reported as leaked. Please use another API key.
+[2025-11-24 13:22:12] Geçersiz kategori veya hata: API Hata: Your API key was reported as leaked. Please use another API key.
+[2025-11-24 13:29:02] Yeni itiraf eklendi. ID: 296. İçerik uzunluğu: 19
+[2025-11-24 13:29:02] Arka plan işlemleri başladı. ID: 296
+[2025-11-24 13:29:02] Hashtagler işlendi.
+[2025-11-24 13:29:02] Gemini API çağrılıyor...
+[2025-11-24 13:29:03] Gemini Yanıtı: Aşk
+[2025-11-24 13:29:03] Kategori güncellendi: Aşk
+[2025-11-24 13:52:39] Yeni itiraf eklendi. ID: 297. İçerik uzunluğu: 13
+[2025-11-24 13:52:39] Arka plan işlemleri başladı. ID: 297
+[2025-11-24 13:52:39] Hashtagler işlendi.
+[2025-11-24 13:52:39] Gemini API çağrılıyor...
+[2025-11-24 13:52:39] Gemini Yanıtı: Komik
+[2025-11-24 13:52:39] Kategori güncellendi: Komik

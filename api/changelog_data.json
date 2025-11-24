@@ -1,0 +1,57 @@
+[
+  {
+    "version": "1.5.0",
+    "date": "2025-11-18",
+    "title": "Büyük Performans ve Güvenlik Güncellemesi",
+    "type": "major",
+    "changes": [
+      "Akış, Kategori ve Arama sayfalarında veritabanı sorguları optimize edildi (N+1 sorunu çözüldü).",
+      "Tüm site genelinde XSS güvenlik önlemleri artırıldı.",
+      "Duyuru sistemi eklendi. Artık önemli gelişmeler ana sayfadan takip edilebilecek.",
+      "Yönetim paneline 'Duyuru Yönetimi' sekmesi eklendi."
+    ]
+  },
+  {
+    "version": "1.4.2",
+    "date": "2025-11-15",
+    "title": "Kullanıcı Profili İyileştirmeleri",
+    "type": "feature",
+    "changes": [
+      "Kullanıcı profillerine özel URL yapısı getirildi (aynenn.com/u/kullaniciadi).",
+      "Profil sayfalarında aktif çerçeve ve rozetlerin görünümü düzeltildi.",
+      "Mobil menüde 'Profil' butonu ile ilgili ufak bir hata giderildi."
+    ]
+  },
+  {
+    "version": "1.4.0",
+    "date": "2025-11-10",
+    "title": "Karma Ekonomisi ve Mağaza",
+    "type": "major",
+    "changes": [
+      "Karma Puanı sistemi aktif edildi. Paylaşım yaparak ve etkileşime girerek puan kazanın.",
+      "Mağaza (Shop) açıldı! Puanlarınızla çerçeve ve rozet satın alabilirsiniz.",
+      "Hediye gönderme sistemi eklendi. Beğendiğiniz itiraflara sanal hediye gönderin."
+    ]
+  },
+  {
+    "version": "1.3.5",
+    "date": "2025-11-05",
+    "title": "Yapay Zeka Entegrasyonları",
+    "type": "feature",
+    "changes": [
+      "Gemini AI ile 'İlham Al' ve 'Yazımı Geliştir' özellikleri eklendi.",
+      "İtiraflar için otomatik duygu analizi (Emoji etiketleri) getirildi.",
+      "Sesli Okuma (TTS) özelliği beta olarak yayına alındı."
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "2025-10-01",
+    "title": "Aynenn.com Yayında!",
+    "type": "initial",
+    "changes": [
+      "Anonim itiraf platformu açıldı.",
+      "Temel üyelik, paylaşım ve yorum sistemleri aktif."
+    ]
+  }
+]
